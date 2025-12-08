@@ -37,6 +37,6 @@ Nous comptons fusionner des données de spécifications (théoriques) et des don
 
 **Rôles identifiés :**
 * *Data Wrangling / Pré-traitement :* Lokmane AKKOUH
-* *Développement D3.js :* Toute l'équipe & [Nom]
-* *Design:* Hamza Motassim & Ben Touhami Mohamed Rida
+* *Développement D3.js :* Toute l'équipe
+* *Design:* Hamza MOTASSIM & Mohamed Rida BEN TOUHAMI
 * *Suivi projet :* Mohamed AFKIR
