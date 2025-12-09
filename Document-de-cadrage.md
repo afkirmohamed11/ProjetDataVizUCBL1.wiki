@@ -24,11 +24,11 @@ Nous comptons fusionner des données de spécifications (théoriques) et des don
     * *Intérêt :* Données réelles.
 * **IEEE Dataport (Backup) :** Dataset de consommation énergétique d'un serveur.
 
-**Plan de secours :** Si les données du data-center de Lyon 1 ou de Hubblo ne sont pas disponibles, nous utiliserons le jeu de données IEEE (serveur au Portugal) pour la partie électrique, couplé aux données Boavizta.
+**[Plan de secours](https://ieee-dataport.org/open-access/data-server-energy-consumption-dataset) :** Si les données du data-center de Lyon 1 ou de Hubblo ne sont pas disponibles, nous utiliserons le jeu de données IEEE (serveur au Portugal) pour la partie électrique, couplé aux données Boavizta.
 
 ## Travaux importants liés au projet
-1.  **Scaphandre (Hubblo) :** Agent de métrologie. *Notre apport :* Focus sur la visualisation pédagogique/exploratoire plutôt que la collecte technique.
-2.  **Datavizta (Boavizta) :** Référence méthodologique. *Notre apport :* Ajout de la dimension temporelle et dynamique.
+1.  **[Scaphandre (Hubblo)](https://hubblo.org/fr/realisations/) :** Agent de métrologie. *Notre apport :* Focus sur la visualisation pédagogique/exploratoire plutôt que la collecte technique.
+2.  **[Datavizta (Boavizta)](https://datavizta.boavizta.org/) : ** Référence méthodologique. *Notre apport :* Ajout de la dimension temporelle et dynamique.
 3.  **Littérature PUE :** Pour contextualiser l'efficacité énergétique.
 
 ## Organisation
