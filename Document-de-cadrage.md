@@ -18,13 +18,13 @@ Nous répondons au besoin de rendre ces données tangibles et explorables afin d
 ## Sources de données choisies
 Nous comptons fusionner des données de spécifications (théoriques) et des données de consommation (réelles).
 
-* **Boavizta (Datavizta) :** Données sous-jacentes au matériel (calcul impact CO2 fabrication/usage).
+* **[Datavizta (Boavizta)](https://datavizta.boavizta.org/) :** Données sous-jacentes au matériel (calcul impact CO2 fabrication/usage).
     * *Limite :* Facteurs d'impacts moyens/théoriques.
-* **Hubblo / Scaphandre :** Données d'analyse de consommation énergétique en France.
+* **[Scaphandre (Hubblo)](https://hubblo.org/fr/realisations/) :** Données d'analyse de consommation énergétique en France.
     * *Intérêt :* Données réelles.
-* **IEEE Dataport (Backup) :** Dataset de consommation énergétique d'un serveur.
+* **[IEEE Dataport (Backup)](https://ieee-dataport.org/open-access/data-server-energy-consumption-dataset) :** Dataset de consommation énergétique d'un serveur.
 
-**Plan de secours :** Si les données du data-center de Lyon 1 ou de Hubblo ne sont pas disponibles, nous utiliserons le jeu de données [IEEE (serveur au Portugal)](https://ieee-dataport.org/open-access/data-server-energy-consumption-dataset) pour la partie électrique, couplé aux données Boavizta.
+
 
 ## Travaux importants liés au projet
 1.  **[Scaphandre (Hubblo)](https://hubblo.org/fr/realisations/) :** Agent de métrologie. *Notre apport :* Focus sur la visualisation pédagogique/exploratoire plutôt que la collecte technique.
