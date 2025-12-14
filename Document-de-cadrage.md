@@ -32,7 +32,7 @@ Nous comptons fusionner des données de spécifications (théoriques) et des don
 3.  **Littérature PUE :** Pour contextualiser l'efficacité énergétique.
 
 ## Organisation
-* **Communication :** WhatsApp/Discord + GitHub Issues/PL.
+* **Communication :** WhatsApp/Discord + GitHub Issues/PR.
 * **Sessions de travail :** Hebdomadaire le samedi + travail asynchrone.
 
 **Rôles identifiés :(non confirmé !)**
