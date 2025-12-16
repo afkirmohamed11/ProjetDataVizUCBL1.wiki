@@ -23,7 +23,7 @@ Nous comptons fusionner des données de spécifications (théoriques) et des don
 * **[Scaphandre (Hubblo)](https://hubblo.org/fr/realisations/) :** Données d'analyse de consommation énergétique en France.
     * *Intérêt :* Données réelles.
     * *Situation :* Accès aux données en attente ; notre encadrant a pris contact avec l’équipe Hubblo et nous attendons leur réponse pour pouvoir exploiter ces données dans le cadre du projet.
-* **[IEEE Dataport (Backup)](https://ieee-dataport.org/open-access/data-server-energy-consumption-dataset) :** Dataset de consommation énergétique d'un serveur.
+* **[IEEE Dataport (Backup)](https://ieee-dataport.org/open-access/data-server-energy-consumption-dataset) :** Dataset de consommation énergétique d'un serveur au Portugal.
 
 
 
