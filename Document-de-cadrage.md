@@ -1,7 +1,13 @@
 # Description du Projet - Visualisation Impact Data Centers
 
-## Quel est le problème abordé / à quel besoin répondez vous ?
-L'impact environnemental du numérique, et spécifiquement des centres de données (data centers), est une préoccupation majeure mais souvent invisible (« le cloud »). Le problème abordé est la difficulté pour les gestionnaires d'infrastructures ou le public de visualiser concrètement la consommation énergétique et l'empreinte carbone associée au matériel serveur. 
+## Quel est le problème abordé / à quel besoin répondez vous ? 
+
+L’impact environnemental du numérique, et plus particulièrement des centres de données (*data centers*), constitue une préoccupation majeure mais demeure souvent abstrait et peu visible pour le grand public (« le cloud »). Le problème abordé réside dans la difficulté, pour les gestionnaires d’infrastructures comme pour les utilisateurs, de visualiser concrètement la consommation énergétique liée au matériel serveur.
+
+À ce stade du projet, nous disposons principalement de données de **consommation énergétique**, tandis que les données précises relatives à l’**empreinte carbone** ne sont pas encore disponibles. Nous prévoyons toutefois d’explorer les possibilités offertes par la plateforme **Datavizta (Boavizta)** afin d’intégrer, si elles sont accessibles, des estimations de l’impact carbone associées aux différents composants et types de matériel.
+
+L’objectif est ainsi de rendre ces informations tangibles et explorables, en établissant un lien clair entre le matériel physique, son usage et, à terme, son coût environnemental en termes d’énergie et d’émissions de CO₂.
+
 
 Nous répondons au besoin de rendre ces données tangibles et explorables afin de mieux comprendre le lien entre le matériel physique, son usage et son coût écologique (CO2/énergie).
 
