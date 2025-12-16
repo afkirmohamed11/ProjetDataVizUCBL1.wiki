@@ -19,9 +19,10 @@ Nous répondons au besoin de rendre ces données tangibles et explorables afin d
 Nous comptons fusionner des données de spécifications (théoriques) et des données de consommation (réelles).
 
 * **[Datavizta (Boavizta)](https://datavizta.boavizta.org/) :** Données sous-jacentes au matériel (calcul impact CO2 fabrication/usage).
-    * *Limite :* Facteurs d'impacts moyens/théoriques.
+    * *Situation :* Les données utilisées proviennent du site **Datavizta** ; elles ont été téléchargées, structurées et stockées localement dans le dépôt GitHub du projet :  https://github.com/afkirmohamed11/ProjetDataVizUCBL1/tree/main/data
 * **[Scaphandre (Hubblo)](https://hubblo.org/fr/realisations/) :** Données d'analyse de consommation énergétique en France.
     * *Intérêt :* Données réelles.
+    * *Situation :* Accès aux données en attente ; notre encadrant a pris contact avec l’équipe Hubblo et nous attendons leur réponse pour pouvoir exploiter ces données dans le cadre du projet.
 * **[IEEE Dataport (Backup)](https://ieee-dataport.org/open-access/data-server-energy-consumption-dataset) :** Dataset de consommation énergétique d'un serveur.
 
 
