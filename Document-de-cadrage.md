@@ -34,9 +34,37 @@ Nous comptons fusionner des données de spécifications (théoriques) et des don
 
 
 ## Travaux importants liés au projet
-1.  **[Scaphandre (Hubblo)](https://hubblo.org/fr/realisations/) :** Agent de métrologie. *Notre apport :* Focus sur la visualisation pédagogique/exploratoire plutôt que la collecte technique.
-2.  **[Datavizta (Boavizta)](https://datavizta.boavizta.org/) :** Référence méthodologique. *Notre apport :* Ajout de la dimension temporelle et dynamique.
-3.  **Littérature PUE :** Pour contextualiser l'efficacité énergétique.
+### 1. [Scaphandre (Hubblo)](https://github.com/hubblo-org/scaphandre)
+* **Ce qu'il fait :** Agent de métrologie capable de remonter la consommation électrique au niveau des processus.
+* **Limite :** Outil backend technique fournissant des données brutes (Watts) sans contexte écologique, destiné aux administrateurs systèmes.
+* **Notre apport :** Focus sur la visualisation pédagogique et l'exploration pour les décideurs, transformant la donnée brute en métrique écologique.
+
+### 2. [Datavizta (Boavizta)](https://datavizta.boavizta.org/)
+* **Ce qu'il fait :** Base de référence méthodologique pour l'impact CO2 de la fabrication et de l'usage.
+* **Limite :** Approche statique basée sur des inventaires.
+* **Notre apport :** Utilisation de ces données comme socle, en y ajoutant la dimension temporelle et dynamique de la consommation réelle.
+
+### 3. [Cloud Carbon Footprint](https://www.cloudcarbonfootprint.org/)
+* **Ce qu'il fait :** Dashboard estimant les émissions carbone des grands fournisseurs cloud (AWS, Azure, GCP).
+* **Limite :** Basé sur des estimations issues de la facturation (reporting mensuel) et non sur la mesure physique directe.
+* **Notre apport :** Visualisation en temps réel (« Live ») pour observer l'impact immédiat d'une tâche informatique.
+
+### 4. [Netdata](https://www.netdata.cloud/)
+* **Ce qu'il fait :** Standard industriel du monitoring d'infrastructure temps réel, très fluide.
+* **Limite :** Surcharge d'information (*Information Overload*) et complexité élevée pour un non-expert.
+* **Notre apport :** Une interface « Zen » et épurée, reprenant la fluidité de Netdata mais focalisée uniquement sur les métriques d'efficacité énergétique (PUE, CO2).
+
+### 5. [Electricity Maps](https://app.electricitymaps.com/)
+* **Ce qu'il fait :** Carte en direct de l'intensité carbone ($gCO_2/kWh$) des réseaux électriques nationaux.
+* **Limite :** Vue externe uniquement (réseau), sans lien avec la consommation interne du Data Center.
+* **Notre apport :** Intégration de cette donnée pour calculer l'empreinte réelle : croisement de la consommation interne (Scaphandre) avec l'intensité du réseau (Electricity Maps).
+
+### 6. Données Banque Mondiale (World Bank)
+* **Ce qu'il fait :** Données historiques de consommation électrique par habitant.
+* **Notre apport :** **Contextualisation et Benchmarking.** Utiliser ces moyennes pour rendre les chiffres parlants (ex : « Ce serveur consomme autant que 3 foyers français »).
+
+### 7. Littérature PUE (Power Usage Effectiveness)
+* **Usage :** Indicateur standard de l'industrie pour contextualiser l'efficacité énergétique des infrastructures (ratio énergie totale / énergie équipement IT).
 
 ## Organisation
 * **Communication :** WhatsApp/Discord + GitHub Issues/PR.
