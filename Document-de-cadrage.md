@@ -18,66 +18,19 @@ Notre projet combine des **données de consommation énergétique réelles** (UC
 
 ## Sources de données utilisées
 
-Nous fusionnons des données de spécifications (théoriques), des données de consommation (réelles), et des données d'impact environnemental.
+Ce projet utilise les sources de données suivantes :
 
-### Données de consommation réelle
-
-* **[UCBL1 - Centre de Données Universitaire](data/ucbl1/)** 
-    * *Contenu :* Relevés mensuels des compteurs électriques du data center de l'Université Claude Bernard Lyon 1.
-    * *Fichiers :* Consommation par compteur, profils de charge, saisonnalité, heatmaps, analyses Pareto.
-    * *Période :* Février - Octobre (données cumulées mensuelles).
-
-* **[IEEE Dataport - Serveur Portugal](data/portugal/)**
-    * *Contenu :* Dataset de consommation énergétique d'un serveur au Portugal.
-    * *Fichiers :* Données quotidiennes, patterns horaires, patterns par jour de semaine, heatmaps.
-    * *Source originale :* [IEEE Dataport - Server Energy Consumption Dataset](https://ieee-dataport.org/open-access/data-server-energy-consumption-dataset)
-
-### Données d'efficacité énergétique (PUE)
-
-* **[Google Data Centers PUE](data/google/)**
-    * *Contenu :* Historique du PUE (Power Usage Effectiveness) des data centers Google de 2011 à 2025.
-    * *Granularité :* Trimestrielle, par site géographique.
-    * *Sites couverts :* 15+ sites mondiaux (Finlande, Belgique, Singapour, Oregon, Iowa, etc.).
-
-* **[Uptime Institute Global Average](data/uptime-%20global%20average/)**
-    * *Contenu :* Moyenne mondiale historique du PUE des data centers (2007-2025).
-    * *Usage :* Benchmark de l'industrie pour contextualiser l'efficacité.
-
-* **[Climatiq - Cloud Providers](data/climatiq/)**
-    * *Contenu :* PUE des grands fournisseurs cloud (AWS, GCP, Azure) et émissions CO₂ par région.
-    * *Fichiers :* Émissions AWS/Azure/GCP par région, PUE par provider.
-
-### Données d'intensité carbone
-
-* **[Google Carbon Free Energy (CFE)](data/yearly%20Carbon%20free%20energy%20for%20Google%20Cloud%20regions/)**
-    * *Contenu :* Pourcentage d'énergie décarbonée et intensité carbone du réseau électrique par région Google Cloud.
-    * *Période :* 2019-2024 (fichiers annuels).
-    * *Régions :* 45+ régions cloud mondiales.
-
-### Données de benchmarking matériel
-
-* **[SPEC Power Servers (SpecPower ssj2008)](data/EfficiencyAnalysis%20-%20SpecPower%20Servers.csv)**
-    * *Contenu :* 1000+ benchmarks d'efficacité énergétique de serveurs (performance/watt à différents niveaux de charge).
-    * *Informations :* Vendor, modèle, processeur, RAM, consommation par niveau de charge (10%-100%), année.
-    * *Usage :* Comparaison d'efficacité entre générations de serveurs.
-
-* **[TechPowerUp SSDs](data/EfficiencyAnalysis%20-%20TechPowerUp%20SSDs.csv)**
-    * *Contenu :* Données d'efficacité énergétique des disques SSD.
-    * *Usage :* Analyse de l'impact des composants de stockage.
-
-* **[CPU/GPU Data (Terminals)](data/terminals/)**
-    * *Contenu :* Données enrichies de consommation CPU et comparaison CPU/GPU.
-    * *Format :* JSON
-
-### Données macro et contexte global
-
-* **[IEA - International Energy Agency](data/iae/)**
-    * *Contenu :* Tendances mondiales de la consommation électrique numérique, part des data centers et réseaux dans la demande globale.
-    * *Chiffres clés :* Data centers = 240-340 TWh (2022), 1-1.3% de la demande électrique mondiale.
-
-* **[California Data Centers](data/californie/)**
-    * *Contenu :* Projections d'impact des data centers en Californie (émissions CO₂, consommation électrique, eau, coûts sanitaires).
-    * *Période :* 2019-2028 (incluant projections haute/basse).
+| Source | Description | Lien |
+|--------|-------------|------|
+| **Uptime Institute** | Historique du PUE (Power Usage Effectiveness) moyen mondial des data centers (2007-2025) | [Uptime Institute Global Survey](https://uptimeinstitute.com/) |
+| **Climatiq** | Émissions CO₂ par région cloud (AWS, Azure, GCP) et PUE des fournisseurs | [Climatiq API](https://www.climatiq.io/) |
+| **Google Cloud CFE** | Pourcentage d'énergie décarbonée et intensité carbone par région Google Cloud (2019-2024) | [Google Cloud Sustainability](https://cloud.google.com/sustainability/region-carbon) |
+| **Next10.org (California)** | Projections d'impact environnemental des data centers en Californie (2019-2028) | [Next10 - AI Environmental Impacts](https://www.next10.org/publications/ai-environmental-public-health-impacts) |
+| **UCBL1** | Relevés mensuels de consommation électrique du data center de l'Université Claude Bernard Lyon 1 | Données internes |
+| **IEEE Dataport (Portugal)** | Dataset de consommation énergétique d'un serveur au Portugal | [IEEE Dataport - Server Energy Dataset](https://ieee-dataport.org/open-access/data-server-energy-consumption-dataset) |
+| **Boavizta API** | Données d'impact environnemental pour l'estimation des émissions des terminaux | [Boavizta API](https://boavizta.github.io/boaviztapi/) |
+| **IEA** | Données sur la consommation énergétique des entreprises technologiques | [IEA - Data Centres and Networks](https://www.iea.org/energy-system/buildings/data-centres-and-data-transmission-networks) |
+| **World Atlas (TopoJSON)** | Données géographiques pour la carte mondiale des régions cloud | [World Atlas](https://github.com/topojson/world-atlas) |
 
 ## Travaux importants liés au projet
 
@@ -119,7 +72,7 @@ Nous fusionnons des données de spécifications (théoriques), des données de c
 * *Data Wrangling / Pré-traitement :* Lokmane AKKOUH
 * *Développement D3.js :* Toute l'équipe
 * *Design :* Hamza MOTASSIM & Mohamed Rida BEN TOUHAMI
-* *Suivi projet :* Mohamed AFKIR & Lokmane AKKOUH
+* *Suivi projet :* Mohamed AFKIR
 
 
 
