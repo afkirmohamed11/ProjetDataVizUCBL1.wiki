@@ -27,7 +27,6 @@ Ce projet utilise les sources de données suivantes :
 | **Google Cloud CFE** | Pourcentage d'énergie décarbonée et intensité carbone par région Google Cloud (2019-2024) | [Google Cloud Sustainability](https://cloud.google.com/sustainability/region-carbon) |
 | **Next10.org (California)** | Projections d'impact environnemental des data centers en Californie (2019-2028) | [Next10 - AI Environmental Impacts](https://www.next10.org/publications/ai-environmental-public-health-impacts) |
 | **UCBL1** | Relevés mensuels de consommation électrique du data center de l'Université Claude Bernard Lyon 1 | Données internes |
-| **IEEE Dataport (Portugal)** | Dataset de consommation énergétique d'un serveur au Portugal | [IEEE Dataport - Server Energy Dataset](https://ieee-dataport.org/open-access/data-server-energy-consumption-dataset) |
 | **Boavizta API** | Données d'impact environnemental pour l'estimation des émissions des terminaux | [Boavizta API](https://boavizta.github.io/boaviztapi/) |
 | **IEA** | Données sur la consommation énergétique des entreprises technologiques | [IEA - Data Centres and Networks](https://www.iea.org/energy-system/buildings/data-centres-and-data-transmission-networks) |
 | **World Atlas (TopoJSON)** | Données géographiques pour la carte mondiale des régions cloud | [World Atlas](https://github.com/topojson/world-atlas) |
